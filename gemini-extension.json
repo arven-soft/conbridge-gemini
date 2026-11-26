@@ -1,0 +1,11 @@
+{
+  "name": "conbridge",
+  "version": "1.0.0",
+  "description": "Find known vulnerabilities on the computers, servers and CMS sites you own, and fix them from Gemini CLI under the approval rules you set.",
+  "mcpServers": {
+    "conbridge": {
+      "httpUrl": "https://mcp.conbridge.app/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
